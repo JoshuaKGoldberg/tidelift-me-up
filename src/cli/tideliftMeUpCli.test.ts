@@ -1,13 +1,21 @@
 import chalk from "chalk";
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import {
+	afterEach,
+	beforeEach,
+	describe,
+	expect,
+	it,
+	type MockInstance,
+	vi,
+} from "vitest";
 
-import { createFakePackageData } from "../fakes.js";
-import { TideliftMeUpError } from "../tideliftMeUp.js";
-import { tideliftMeUpCli } from "./tideliftMeUpCli.js";
+import { createFakePackageData } from "../fakes.ts";
+import { TideliftMeUpError } from "../tideliftMeUp.ts";
+import { tideliftMeUpCli } from "./tideliftMeUpCli.ts";
 
 const mockGetNpmWhoami = vi.fn();
 
-vi.mock("../getNpmWhoami.js", () => ({
+vi.mock("../getNpmWhoami.ts", () => ({
 	get getNpmWhoami() {
 		return mockGetNpmWhoami;
 	},
@@ -15,8 +23,8 @@ vi.mock("../getNpmWhoami.js", () => ({
 
 const mockTideliftMeUp = vi.fn();
 
-vi.mock("../tideliftMeUp.js", async () => {
-	const actual = await vi.importActual("../tideliftMeUp.js");
+vi.mock("../tideliftMeUp.ts", async () => {
+	const actual = await vi.importActual("../tideliftMeUp.ts");
 	return {
 		get tideliftMeUp() {
 			return mockTideliftMeUp;
@@ -33,9 +41,9 @@ const fakePackage = {
 	name: "package1",
 };
 
-describe("tideliftMeUpCli", () => {
-	let mockError: ReturnType<typeof vi.spyOn>;
-	let mockLog: ReturnType<typeof vi.spyOn>;
+describe(tideliftMeUpCli, () => {
+	let mockError: MockInstance<typeof console.error>;
+	let mockLog: MockInstance<typeof console.log>;
 
 	beforeEach(() => {
 		mockError = vi.spyOn(console, "error").mockImplementation(() => undefined);

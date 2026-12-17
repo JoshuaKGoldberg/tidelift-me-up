@@ -1,10 +1,9 @@
 import { PackageData } from "npm-username-to-packages";
 
-import type { packageOwnerships, packageStatuses } from "./cli/choices.js";
+import type { packageOwnerships, packageStatuses } from "./cli/choices.ts";
 
 export type EstimatedPackage =
-	| EstimatedPackageLifted
-	| EstimatedPackageNotLifted;
+	EstimatedPackageLifted | EstimatedPackageNotLifted;
 
 export interface EstimatedPackageBase {
 	data: PackageData;

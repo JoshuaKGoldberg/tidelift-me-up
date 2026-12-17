@@ -2,12 +2,12 @@ import chalk from "chalk";
 import { parseStandardArgv } from "parse-standard-args";
 import { z } from "zod";
 
-import { getNpmWhoami } from "../getNpmWhoami.js";
-import { parseOwnership } from "../parseOwnership.js";
-import { jsonReporter } from "../reporters/jsonReporter.js";
-import { textReporter } from "../reporters/textReporter.js";
-import { tideliftMeUp, TideliftMeUpError } from "../tideliftMeUp.js";
-import { packageOwnerships, packageStatuses } from "./choices.js";
+import { getNpmWhoami } from "../getNpmWhoami.ts";
+import { parseOwnership } from "../parseOwnership.ts";
+import { jsonReporter } from "../reporters/jsonReporter.ts";
+import { textReporter } from "../reporters/textReporter.ts";
+import { tideliftMeUp, TideliftMeUpError } from "../tideliftMeUp.ts";
+import { packageOwnerships, packageStatuses } from "./choices.ts";
 
 const reporters = {
 	json: jsonReporter,
