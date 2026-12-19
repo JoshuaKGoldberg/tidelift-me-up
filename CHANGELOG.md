@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.8.0](https://github.com/JoshuaKGoldberg/tidelift-me-up/compare/0.7.1...0.8.0) (2026-12-19)
+
+### Features
+
+- use parse-standard-args for CLI parsing ([#1074](https://github.com/JoshuaKGoldberg/tidelift-me-up/issues/1074)) ([a938b61](https://github.com/JoshuaKGoldberg/tidelift-me-up/commit/a938b61fbdf46a632a9aefb5e08e5c7c92c6dd91)), closes [#1073](https://github.com/JoshuaKGoldberg/tidelift-me-up/issues/1073)
+
 ## [0.7.1](https://github.com/JoshuaKGoldberg/tidelift-me-up/compare/0.7.0...0.7.1) (2026-11-24)
 
 ### Bug Fixes
