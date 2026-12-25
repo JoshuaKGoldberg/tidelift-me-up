@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.8.1](https://github.com/JoshuaKGoldberg/tidelift-me-up/compare/0.8.0...0.8.1) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency parse-standard-args to ^0.7.0 ([#1131](https://github.com/JoshuaKGoldberg/tidelift-me-up/issues/1131)) ([58daaf6](https://github.com/JoshuaKGoldberg/tidelift-me-up/commit/58daaf6d01e810dc5ac932df3a74417c5b5940c8))
+
 ## [0.8.0](https://github.com/JoshuaKGoldberg/tidelift-me-up/compare/0.7.1...0.8.0) (2026-12-19)
 
 ### Features
