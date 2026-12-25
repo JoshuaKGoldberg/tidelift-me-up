@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.9.0](https://github.com/JoshuaKGoldberg/tidelift-me-up/compare/0.8.1...0.9.0) (2026-12-25)
+
+### Features
+
+- raise the minimum Node.js version to 22.22.2 ([#1135](https://github.com/JoshuaKGoldberg/tidelift-me-up/issues/1135)) ([19c2adc](https://github.com/JoshuaKGoldberg/tidelift-me-up/commit/19c2adc6d45030f6d03afa4ff54953d556f71cbe)), closes [#1134](https://github.com/JoshuaKGoldberg/tidelift-me-up/issues/1134), references [#1085](https://github.com/JoshuaKGoldberg/tidelift-me-up/issues/1085)
+
 ## [0.8.1](https://github.com/JoshuaKGoldberg/tidelift-me-up/compare/0.8.0...0.8.1) (2026-12-25)
 
 ### Bug Fixes
