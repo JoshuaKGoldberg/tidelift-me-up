@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.9.1](https://github.com/JoshuaKGoldberg/tidelift-me-up/compare/0.9.0...0.9.1) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency chalk to v6 ([#1085](https://github.com/JoshuaKGoldberg/tidelift-me-up/issues/1085)) ([f144d9e](https://github.com/JoshuaKGoldberg/tidelift-me-up/commit/f144d9e239f00c4caf765aa44e5890ed053cda8d))
+
 ## [0.9.0](https://github.com/JoshuaKGoldberg/tidelift-me-up/compare/0.8.1...0.9.0) (2026-12-25)
 
 ### Features
